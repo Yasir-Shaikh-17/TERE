@@ -1,0 +1,357 @@
+:root {
+    --color-green: #75BF7A;
+    --color-gray: #8B8BA5;
+    --color-lightGray: #9E9DA2;
+    --color-white: #ffffff;
+    --color-black: #000000;
+}
+
+@media (max-width: 1150px) {
+
+    .heroButtons .btn {
+        padding: 8px 22px;
+    }
+
+}
+
+@media(max-width: 950px) {
+
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 0px 20px;
+    }
+
+    .navbar {
+        padding: 0px 20px;
+    }
+
+    .hero {
+        height: auto;
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .heroLeft {
+        height: auto;
+        width: 100%;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .heroLeft h1,
+    .heroLeft p {
+        text-align: center;
+    }
+
+    .heroLeft h1 {
+        font-size: 6.5vw;
+    }
+
+    .heroLeft p {
+        font-size: 2.5vw;
+    }
+
+
+    .heroRight {
+        height: 45vh;
+        width: 60%;
+    }
+
+    .navRight ul {
+        gap: 20px;
+    }
+
+    .navLeft img {
+        height: 7vw;
+    }
+
+    .heroButtons .btn h3 {
+        font-size: 3vw;
+    }
+
+    .applySection {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 25px;
+        padding: 25px 30px;
+        margin: 25px 0px;
+    }
+
+    .paraCard {
+        width: 100%;
+    }
+
+    .apply_para {
+        font-size: 4.5vw;
+    }
+
+    .inp_btn {
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .inp_btn input,
+    .inp_btn button {
+        width: 100%;
+        font-size: 3.5vw;
+    }
+
+    .inp_btn input::placeholder {
+        font-size: 3.5vw;
+    }
+
+    .works {
+        margin: 25px 0px;
+    }
+
+    .works h2,
+    .works h2 span {
+        font-size: 6vw;
+    }
+
+    .works p {
+        font-size: 3vw;
+        padding: 0px 100px;
+    }
+
+    .circleDekstop {
+        display: none;
+    }
+
+    .circleMobile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 135px;
+        padding: 0px 20px;
+    }
+
+    .cardContainer {
+        gap: 20px;
+    }
+
+    .card {
+        flex-direction: column;
+        align-self: center;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .cardLeft {
+        width: 100%;
+    }
+
+    .cardLeft .paraCard {
+        display: none;
+    }
+
+    .headingContainer {
+        justify-content: center;
+    }
+
+    .headingContainer h2 {
+        font-size: 12vw;
+    }
+
+    .headingContainer p {
+        font-size: 5vw;
+    }
+
+    .card2 {
+        flex-direction: column-reverse;
+    }
+
+    .paraMobile {
+        display: block;
+        text-align: center;
+        font-size: 5vw;
+        color: var(--color-lightGray);
+    }
+
+    .benefitsContainer h2 {
+        font-size: 8vw;
+    }
+
+    .footerContainer {
+        flex-direction: column-reverse;
+        gap: 30px;
+    }
+
+    .footerContainer .logo {
+        display: none;
+    }
+
+    .mobileLogo {
+        display: block;
+    }
+
+    .mobileLogo img {
+        height: 50px;
+    }
+
+    .footerBtn {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .footerContainer .ul2 {
+        display: none;
+    }
+
+    .footerContainer ul li {
+        text-align: center;
+        font-size: 3vw;
+    }
+
+
+    .footerBtn .btn {
+        padding: 10px 25px;
+    }
+
+    .footerBtn .btn img {
+        height: 25px;
+    }
+
+    .copyPara {
+        font-size: 3vw;
+    }
+
+    .numbers .one-three h3 {
+        font-size: 6vw;
+    }
+
+    .numbers .one-three p {
+        font-size: 5vw;
+    }
+
+    .numbers .one-three img {
+        height: 80px;
+        width: 80px;
+    }
+
+    .numbers .two-four img {
+        height: 80px;
+        width: 80px;
+    }
+
+    .numbers .two-four h3 {
+        font-size: 6vw;
+    }
+
+    .numbers .two-four p {
+        font-size: 5vw;
+    }
+
+}
+
+
+
+
+@media (max-width: 700px) {
+
+    .navRight ul {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .heroLeft h1 {
+        font-size: 8.5vw;
+    }
+
+    .heroLeft p {
+        font-size: 4vw;
+    }
+
+    .heroRight {
+        width: 80%;
+    }
+
+
+    .works h2,
+    .works h2 span {
+        font-size: 8vw;
+    }
+
+    .works p {
+        font-size: 3.5vw;
+        padding: 0px 20px;
+    }
+
+
+    .benefitsContainer h2 {
+        font-size: 10vw;
+    }
+
+
+    .headingContainer p {
+        font-size: 6vw;
+    }
+
+    .footerContainer ul li {
+        font-size: 4vw;
+    }
+
+
+    .copyPara {
+        font-size: 3.5vw;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .heroRight {
+        width: 100%;
+    }
+
+
+    .applySection {
+        padding: 15px 20px;
+    }
+
+    .works h2,
+    .works h2 span {
+        font-size: 10vw;
+    }
+
+    .works p {
+        font-size: 4vw;
+        padding: 0px;
+    }
+
+
+    .benefitsContainer h2 {
+        font-size: 12vw;
+    }
+
+
+    .headingContainer p {
+        font-size: 7vw;
+    }
+
+    .footerContainer ul li {
+        font-size: 5vw;
+    }
+
+
+    .copyPara {
+        font-size: 4vw;
+    }
+
+    .numbers .one-three img {
+        height: 60px;
+        width: 60px;
+    }
+
+    .numbers .two-four img {
+        height: 60px;
+        width: 60px;
+    }
+
+
+}

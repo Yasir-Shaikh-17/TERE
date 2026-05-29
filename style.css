@@ -1,0 +1,624 @@
+:root {
+    --color-green: #75BF7A;
+    --color-gray: #8B8BA5;
+    --color-lightGray: #9E9DA2;
+    --color-white: #ffffff;
+    --color-black: #000000;
+}
+
+@font-face {
+    font-family: 'gilroy_light';
+    src: url('Assests/fonts/Gilroy-Light.otf');
+}
+
+@font-face {
+    font-family: 'gilroy_extra_bold';
+    src: url('Assests/fonts/Gilroy-ExtraBold.otf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "gilroy_light";
+}
+
+main {
+    padding: 0px 80px;
+}
+
+/* ------------ Navbar --------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 14vh;
+    padding: 0px 80px;
+}
+
+.navLeft img {
+    height: 4vw;
+}
+
+.navRight ul {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+}
+
+.navRight ul li {
+    list-style: none;
+}
+
+.navRight ul li a {
+    text-decoration: none;
+    color: var(--color-black);
+    font-weight: 600;
+    position: relative;
+}
+
+.navRight ul li a::before {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    height: 3px;
+    width: 0%;
+    background-color: var(--color-green);
+    transition: all 0.3s ease-in-out;
+}
+
+.navRight ul li a:hover:before {
+    width: 100%;
+}
+
+.navRight ul li button {
+    background-color: var(--color-green);
+    color: var(--color-white);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.5vw;
+    transition: all 0.3s ease-in-out;
+}
+
+.navRight ul li button:hover {
+    transform: scale(1.04);
+    cursor: pointer;
+}
+
+.navRight ul li button:active {
+    transform: scale(0.95);
+}
+
+.hamburger {
+    display: none;
+}
+
+/* ------------ Hero --------------- */
+.hero {
+    height: 86vh;
+    display: flex;
+}
+
+/* ------------ Hero Left --------------- */
+.heroLeft {
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 60px;
+    padding: 10px 0px;
+}
+
+.heroLeft_text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.heroLeft h1 {
+    font-weight: bolder;
+    font-family: "gilroy_extra_bold";
+    font-size: 4.5vw;
+    transition: all 0.3s ease-in-out;
+}
+
+.heroLeft p {
+    font-size: 2vw;
+    color: var(--color-lightGray);
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.heroButtons {
+    display: flex;
+    gap: 30px;
+}
+
+.heroButtons .btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 5px;
+    font-family: "gilroy_extra_bold";
+    font-weight: 800;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase;
+}
+
+.heroButtons .btn:hover {
+    transform: scale(1.04);
+    cursor: pointer;
+}
+
+.heroButtons .btn:active {
+    transform: scale(0.95);
+}
+
+.heroButtons .btn img {
+    height: 30px;
+}
+
+.heroButtons .btn h3 {
+    font-size: 1.5vw;
+}
+
+
+/* ------------ Hero Right --------------- */
+.heroRight {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.heroRight img {
+    height: 100%;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+/* ------------ APPLY SECTION --------------- */
+.applySection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-green);
+    margin: 65px 0px;
+    padding: 55px 70px;
+    border-radius: 10px;
+}
+
+.apply_para {
+    font-weight: 600;
+    font-size: 1.8vw;
+    color: var(--color-white);
+    transition: all 0.3s ease-in-out;
+}
+
+.inp_btn {
+    width: 70%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+}
+
+.inp_btn input {
+    padding: 20px 10px;
+    font-size: 1.5vw;
+    font-weight: 800;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 55%;
+    color: var(--color-gray);
+    transition: all 0.3s ease-in-out;
+}
+
+.inp_btn input::placeholder {
+    font-size: 1.5vw;
+    font-weight: 800;
+    color: var(--color-lightGray);
+}
+
+.inp_btn button {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    font-size: 1.5vw;
+    font-family: "gilroy_extra_bold";
+    text-transform: uppercase;
+    border: none;
+    padding: 20px 40px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.inp_btn button:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+.inp_btn button:active {
+    transform: scale(0.95);
+    cursor: pointer;
+}
+
+
+/* --------- WORKS AND PARA ------------*/
+
+.works {
+    text-align: center;
+    margin: 65px 0px 135px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.works h2 {
+    font-size: 5vw;
+    text-transform: uppercase;
+    font-family: "gilroy_extra_bold";
+    transition: all 0.3s ease-in-out;
+}
+
+.works h2 span {
+    color: var(--color-green);
+    font-size: 5vw;
+    text-transform: uppercase;
+    font-family: "gilroy_extra_bold";
+    transition: all 0.3s ease-in-out;
+}
+
+.works p {
+    color: var(--color-lightGray);
+    font-size: 2vw;
+    padding: 0px 200px;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+/* --------- CIRCLE SECTION ------------*/
+.circleContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    height: 400px;
+}
+
+.circleLeft {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25%;
+}
+
+.one-three {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    gap: 10px;
+}
+
+.one-three img {
+    height: 60px;
+    width: 60px;
+}
+
+.one-three h3 {
+    font-family: "gilroy_extra_bold";
+}
+
+.one-three p {
+    color: var(--color-lightGray);
+    font-weight: 500;
+}
+
+.one-three p,
+.one-three h3 {
+    text-align: end;
+}
+
+.circle {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    background-color: var(--color-green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.circleRight {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25%;
+}
+
+.two-four {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.two-four img {
+    height: 60px;
+    width: 60px;
+}
+
+.two-four h3 {
+    font-family: "gilroy_extra_bold";
+}
+
+.two-four p {
+    color: var(--color-lightGray);
+    font-weight: 500;
+}
+
+.two-four p,
+.two-four h3 {
+    text-align: start;
+}
+
+.dotsHeading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.dotsHeading h2 {
+    text-transform: uppercase;
+    font-family: "gilroy_extra_bold";
+    font-size: 4vw;
+}
+
+.dotsHeading h2 span {
+    color: var(--color-green);
+    font-family: "gilroy_extra_bold";
+}
+
+.circleMobile {
+    display: none;
+}
+
+
+
+.circleMobile .circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.circleMobile .circle .dots {
+    margin-top: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers {
+    margin-top: 135px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.numbers .one-three {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers .one-three img {
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers .two-four img {
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers .one-three h3,
+.numbers .one-three p {
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers .two-four {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.numbers .two-four h3,
+.numbers .two-four p {
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+
+/* ------------- BENEFITS SECTION -------------- */
+.benefitsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0px;
+    gap: 30px;
+}
+
+.benefitsContainer h2 {
+    text-transform: uppercase;
+    font-family: "gilroy_extra_bold";
+    font-size: 4vw;
+    transition: all 0.3s ease-in-out;
+}
+
+.benefitsContainer h2 span {
+    font-family: "gilroy_extra_bold";
+    color: var(--color-green);
+    transition: all 0.3s ease-in-out;
+}
+
+.cardContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    border: 1px solid var(--color-lightGray);
+    padding: 30px 60px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.cardLeft {
+    width: 45%;
+}
+
+.headingContainer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.headingContainer h2 {
+    color: var(--color-green);
+    font-size: 6vw;
+    transition: all 0.3s ease-in-out;
+}
+
+.headingContainer p {
+    font-size: 2.5vw;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.cardRight img {
+    transition: all 0.3s ease-in-out;
+}
+
+.paraCard p {
+    font-size: 1.5vw;
+    color: var(--color-lightGray);
+    transition: all 0.3s ease-in-out;
+}
+
+.card1 {
+    align-self: flex-start;
+}
+
+.card2 {
+    align-self: flex-end;
+}
+
+.card3 {
+    align-self: flex-start;
+}
+
+.paraMobile {
+    display: none;
+    transition: all 0.3s ease-in-out;
+}
+
+
+/* ------------- FOOTER ------------- */
+.footerContainer {
+    padding: 40px 80px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--color-lightGray);
+}
+
+.footerContainer .logo {
+    transition: all 0.3s ease-in-out;
+}
+
+.footerContainer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.footerContainer ul li {
+    list-style: none;
+    color: var(--color-gray);
+    transition: all 0.3s ease-in-out;
+}
+
+.footerContainer ul li h2 {
+    color: var(--color-black);
+}
+
+.footerBtn .btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: "gilroy_extra_bold";
+    font-weight: 800;
+    background-color: var(--color-black);
+    color: var(--color-white);
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase;
+}
+
+.footerBtn .btn img {
+    height: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.copyPara {
+    color: var(--color-green);
+    text-align: center;
+    padding: 20px 0px;
+    transition: all 0.3s ease-in-out;
+}
+
+.mobileLogo {
+    display: none;
+    transition: all 0.3s ease-in-out;
+}
